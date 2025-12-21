@@ -23,6 +23,7 @@
     --bg-image: url('./images/background.jpg');
 }
 
+
 /* =========================
    USER INTERACTION
    ========================= */
@@ -108,7 +109,7 @@ body {
     margin: 6% 5%;
     padding: 2% 3%;
     font-size: 3vh;
-    background-color: var(--color-bg-menu-section);
+    background-color: #00ffff20;
     border-radius: 20px;
 }
 
@@ -127,7 +128,7 @@ body {
 }
 
 #qrTitle {
-    color: var(--color-text-primary);
+    color: var(--color-text-secondary);
     text-shadow: 10px 10px 10px var(--color-shadow-primary);
     text-align: center;
 }
@@ -459,7 +460,7 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
-    color: var(--color-text-primary);
+    color: var(--color-text-secondary);
 }
 
 #drinkInfo {
