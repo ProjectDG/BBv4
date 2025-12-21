@@ -54,7 +54,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add Ingredients to Yari", "Stir Until Chilled", "Strain Into a Chilled Coupe Glass", "Float Vanilla Cream on Top Using Bar Spoon", "Garnish with Blackbird Stencil & Chocolate Fortune Cookie"],
-                "batch" : ["Coming Soon..."],
+                "batch" : null,
                 "alt. batch" : null
             },
             {
@@ -70,7 +70,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients to a shaker & shake vigorously", "Hard dump into a DOF Glass", "Garnish with Orchid & Boba"],
-                "batch" : ["Coming Soon...", "Mango Puree", "Lemon Juice", "Orgeat Syrup"],
+                "batch" : null,
                 "alt. batch" : null
             },
             {
@@ -86,7 +86,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients into a shaker with ice and shake until well-chilled", "Hard dump into a Fu Manchu Glass", "Top with crushed ice", "Garnish with Chopsticks, Lychee & Mint Sprig"],
-                "batch" : ["Coming Soon...", "Pineapple", "Lime", "Coconut Cream"],
+                "batch" : null,
                 "alt. batch" : null
             },
             {
@@ -97,12 +97,12 @@
                 "liquor" : ["Haku Vodka - 2 oz"],
                 "liqueur" : null,
                 "vermouth" : null,
-                "mixers" : ["Crazy Rich Batch - 2 oz", "Kiwi - 2 to 3 slices"],
+                "mixers" : ["Crazy Rich Batch - 2 oz", "Kiwi"],
                 "garnish" : ["Orchid"],
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients into a shaker with ice and shake until well-chilled", "Hard dump into a Oriental Glass", "Garnish with Orchid"],
-                "batch" : ["Coming Soon..."],
+                "batch" : null,
                 "alt. batch" : null
             },
             {
@@ -193,7 +193,7 @@
                 "liquor" : ["Reposado Tequila - 1 oz"],
                 "liqueur" : ["Borghetti - .75 oz", "Licor 43 - .5 oz"],
                 "vermouth" : null,
-                "mixers" : ["Miso Caramel Cold Brew ISI"],
+                "mixers" : ["Miso Caramel Cold Brew"],
                 "garnish" : ["Dehydrated Orange"],
                 "section" : "cocktails",
                 "photo" : null,
@@ -214,7 +214,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients to a shaker & Dry Shake", "Add Ice & Shake Vigorously", "Double Strain Into a Chilled Coupe Glass", "Garnish with Dehydrated Lime"],
-                "batch" : ["Coming Soon...", "Lime", "Pineapple", "Pho Syrup - Cardamom, Star Anise, Clove, Cinnamon"],
+                "batch" : null,
                 "alt. batch" : null
             },
 
@@ -1733,6 +1733,53 @@
 
         "inventory": 
         [
+            {
+                "category": "Blackbird Specific",
+                "items": [
+                { "name": "Sichuan Pepper Infused Gin", "description": [], "alternatives": [] },
+                { "name": "Lychee Liqueur", "description": [], "alternatives": [] },
+                { "name": "Cobra Kai Batch", "description": [], "alternatives": [] },
+                { "name": "Spring 44", "description": [], "alternatives": [] },
+                { "name": "Confucius Batch", "description": [], "alternatives": [] },
+                { "name": "Haku Vodka", "description": [], "alternatives": [] },
+                { "name": "Crazy Rich Batch", "description": [], "alternatives": [] },
+                { "name": "Kiwi", "description": [], "alternatives": [] },
+                { "name": "Chili Infused Tequila", "description": [], "alternatives": [] },
+                { "name": "St. George", "description": [], "alternatives": [] },
+                { "name": "Spiced Pear", "description": [], "alternatives": [] },
+                { "name": "Pear Juice", "description": [], "alternatives": [] },
+                { "name": "Cardamaro", "description": [], "alternatives": [] },
+                { "name": "Awayuki Gin", "description": [], "alternatives": [] },
+                { "name": "Cantaloupe Juice", "description": [], "alternatives": [] },
+                { "name": "Pandam Syrup", "description": [], "alternatives": [] },
+                { "name": "400 Conejos", "description": [], "alternatives": [] },
+                { "name": "Passion Fruit Syrup", "description": [], "alternatives": [] },
+                { "name": "Vanilla Syrup", "description": [], "alternatives": [] },
+                { "name": "Dulce Vida Tequila", "description": [], "alternatives": [] },
+                { "name": "Misunderstood", "description": [], "alternatives": [] },
+                { "name": "Ginger Whiskey", "description": [], "alternatives": [] },
+                { "name": "Skrewball", "description": [], "alternatives": [] },
+                { "name": "Peanut Butter Whiskey", "description": [], "alternatives": [] },
+                { "name": "Sugar Cube", "description": [], "alternatives": [] },
+                { "name": "Sake", "description": [], "alternatives": [] },
+                { "name": "Reposado Tequila", "description": [], "alternatives": [] },
+                { "name": "Borghetti", "description": [], "alternatives": [] },
+                { "name": "Licor 43", "description": [], "alternatives": [] },
+                { "name": "Miso Caramel cold Brew", "description": [], "alternatives": [] },
+                { "name": "Tito's Vodka", "description": [], "alternatives": [] },
+                { "name": "Key Lime Rum", "description": [], "alternatives": [] },
+                { "name": "Pho King Good Batch", "description": [], "alternatives": [] },
+                { "name": "", "description": [], "alternatives": [] },
+                { "name": "", "description": [], "alternatives": [] },
+                { "name": "", "description": [], "alternatives": [] },
+                { "name": "", "description": [], "alternatives": [] }
+                ]
+            },
+
+
+
+
+
             {
                 "category": "Rim Garnishes",
                 "items": [
