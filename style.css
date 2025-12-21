@@ -872,3 +872,18 @@ button {
         background-size: cover;
     }
 }
+
+
+@media screen and (orientation: portrait) {
+    body {
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: auto 100%; /* height fills viewport, width auto */
+    }
+
+    ::backdrop {
+        background-image: var(--bg-image);
+        background-position: center center;
+        background-size: auto 100%; /* match body behavior in fullscreen */
+    }
+}
