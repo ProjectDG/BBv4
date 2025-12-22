@@ -54,7 +54,7 @@ fetch('data.json')
       d3.select("body").append("div").attr("id", "topNav");
       d3.select("#topNav").append("div").attr("id", "hamburgerMenu").attr("class", "hamburger-menu").html(`<div class="bar"></div><div class="bar"></div><div class="bar"></div>`);
       d3.select("#topNav").append("button").text("Menu  Cocktails").attr("class", "button nav-buttons").attr("id", "cocktails");
-      d3.select("#topNav").append("button").text("Retired Recipes").attr("class", "button nav-buttons retired").attr("id", "originals");
+      d3.select("#topNav").append("button").text("House Recipes").attr("class", "button nav-buttons retired").attr("id", "originals");
       d3.select("body").append("div").attr("id", "mainContainer");
       d3.select("body").append("div").attr("id", "bottomNav");
       d3.select("#bottomNav").append("button").text("Search Drinks / Often Called").attr("class", "button nav-buttons").attr("id", "searchDrinks");
@@ -152,7 +152,7 @@ fetch('data.json')
       }
     });
 
-    $('body').on('click', '#shotsSection, #favoritesSection, #inventorySection, #sectionSetupSection, #settingsSection', function(event) {
+    $('body').on('click', '#shotsSection, #favoritesSection, #inventorySection, #sectionSetupSection', function(event) {
       $('#menu').hide();
       $("#mainContainer").empty();
       d3.select("#mainContainer").append("h1").attr("class", "under-construction").text("...Under Construction...");
@@ -242,6 +242,165 @@ fetch('data.json')
     // $('body').on('click', '#sectionSetupSection', function(event) {
     //   window.open("https://projectdg.github.io/PJKv4SectionSetup/", "_blank");
     // });
+
+
+
+
+  $('body').on('click', '#settingsSection', function(event) {
+  $('#menu').hide();
+  $("#mainContainer").empty();
+
+  const themeContainer = d3.select("#mainContainer")
+    .append("div")
+    .attr("id", "themeContainer")
+    .style("display", "flex")
+    .style("flex-direction", "column")
+    .style("align-items", "center")
+    .style("gap", "20px")
+    .style("padding", "2%");
+
+  const themes = [
+    {
+      name: "Cyberpunk",
+      className: "theme-cyberpunk",
+      buttonStyle: "background:#1a1a1a;color:#ff00ff;border:2px solid #ff00ff;padding:15px 30px;width:250px;box-shadow:0 0 10px #ff00ff;text-shadow:1px 1px #000;",
+      bodyStyle: {
+        "background-image": "url('./images/cyberpunk-bg.jpg')",
+        "background-color": "#111",
+        "color": "#ff00ff"
+      },
+      navStyle: {
+        "background-color": "#1a1a1a",
+        "color": "#ff00ff",
+        "border-color": "#ff00ff"
+      },
+      buttonTextColor: "#ff00ff",
+      modalStyle: {
+        "background-color": "rgba(0,0,0,0.95)",
+        "color": "#ff00ff"
+      }
+    },
+    {
+      name: "Pip-Boy",
+      className: "theme-pipboy",
+      buttonStyle: "background:#000;color:#00ff00;border:2px solid #00ff00;padding:15px 30px;width:250px;box-shadow:0 0 10px #00ff00;",
+      bodyStyle: {
+        "background-image": "none",
+        "background-color": "#000",
+        "color": "#00ff00"
+      },
+      navStyle: {
+        "background-color": "#000",
+        "color": "#00ff00",
+        "border-color": "#00ff00"
+      },
+      buttonTextColor: "#00ff00",
+      modalStyle: {
+        "background-color": "rgba(0,0,0,0.95)",
+        "color": "#00ff00"
+      }
+    },
+    {
+      name: "Dark Mode",
+      className: "theme-dark",
+      buttonStyle: "background:#000;color:#ddd;border:2px solid #444;padding:15px 30px;width:250px;box-shadow:0 0 10px #444;",
+      bodyStyle: {
+        "background-image": "none",
+        "background-color": "#000",
+        "color": "#ddd"
+      },
+      navStyle: {
+        "background-color": "#000",
+        "color": "#ddd",
+        "border-color": "#444"
+      },
+      buttonTextColor: "#ddd",
+      modalStyle: {
+        "background-color": "rgba(0,0,0,0.95)",
+        "color": "#ddd"
+      }
+    }
+  ];
+
+  themes.forEach(theme => {
+    themeContainer.append("button")
+      .text(theme.name)
+      .attr("class", "button nav-buttons theme-button")
+      .attr("style", theme.buttonStyle)
+      .on("click", () => {
+
+  // Body
+  $("body").css({
+    "background-image": theme.bodyStyle["background-image"],
+    "background-color": theme.bodyStyle["background-color"],
+    "color": theme.bodyStyle["color"],
+    "background-size": "cover"
+  });
+
+  // Top / Bottom / Side nav
+  $("#topNav, #bottomNav, #menu").css({
+    "background-color": theme.navStyle["background-color"],
+    "color": theme.navStyle["color"],
+    "border-color": theme.navStyle["border-color"]
+  });
+
+  // ALL buttons except theme buttons
+  $(".button").not(".theme-button").each(function () {
+    $(this).css({
+      "color": theme.buttonTextColor,
+      "border-color": theme.navStyle["border-color"],
+      "box-shadow": `0 0 10px ${theme.buttonTextColor}`,
+      "background-color": theme.navStyle["background-color"]
+    });
+  });
+
+  // Alphabet nav + letters
+  $("#alphabetNav").css({
+    "background": theme.navStyle["background-color"],
+    "border-bottom": `1px solid ${theme.navStyle["border-color"]}`
+  });
+
+  $(".alpha-link").css("color", theme.bodyStyle["color"]);
+
+  // Drink list headers + items
+  $(".letter-header").css("color", theme.bodyStyle["color"]);
+  $(".drink-list").css("color", theme.bodyStyle["color"]);
+
+  // Recipe + instruction sections
+  $(".recipe-title, .instructions-title, .instructions, .recipe, .info-divs").css({
+    "color": theme.bodyStyle["color"]
+  });
+
+  // Batch cards
+  $(".batch-cards").css({
+    "background-color": theme.navStyle["background-color"],
+    "color": theme.bodyStyle["color"],
+    "border-color": theme.navStyle["border-color"]
+  });
+
+  // Modal
+  $("#modalBG").css("background-color", "rgba(0,0,0,0.85)");
+  $("#modalContent").css({
+    "background-color": theme.modalStyle["background-color"],
+    "color": theme.modalStyle["color"]
+  });
+
+  $(".modal-title, .modal-alt-title, .modal-li").css("color", theme.modalStyle["color"]);
+
+  // Missing ingredients stay red
+  $(".missing").css("color", "red");
+});
+
+  });
+});
+
+
+
+
+
+
+
+
 
     $('body').on('click', '#qrCodeSection', function(event) { 
       $('#menu').hide();

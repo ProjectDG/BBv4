@@ -54,7 +54,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add Ingredients to Yari", "Stir Until Chilled", "Strain Into a Chilled Coupe Glass", "Float Vanilla Cream on Top Using Bar Spoon", "Garnish with Blackbird Stencil & Chocolate Fortune Cookie"],
-                "batch" : null,
+                "batch" : ["Black"],
                 "alt. batch" : null
             },
             {
@@ -70,7 +70,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients to a shaker & shake vigorously", "Hard dump into a DOF Glass", "Garnish with Orchid & Boba"],
-                "batch" : null,
+                "batch" : ["Black & Orange"],
                 "alt. batch" : null
             },
             {
@@ -86,7 +86,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients into a shaker with ice and shake until well-chilled", "Hard dump into a Fu Manchu Glass", "Top with crushed ice", "Garnish with Chopsticks, Lychee & Mint Sprig"],
-                "batch" : null,
+                "batch" : ["Orange & White"],
                 "alt. batch" : null
             },
             {
@@ -102,7 +102,7 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients into a shaker with ice and shake until well-chilled", "Hard dump into a Oriental Glass", "Garnish with Orchid"],
-                "batch" : null,
+                "batch" : ["Green & White"],
                 "alt. batch" : null
             },
             {
@@ -214,8 +214,51 @@
                 "section" : "cocktails",
                 "photo" : null,
                 "instructions" : ["Add all ingredients to a shaker & Dry Shake", "Add Ice & Shake Vigorously", "Double Strain Into a Chilled Coupe Glass", "Garnish with Dehydrated Lime"],
-                "batch" : null,
+                "batch" : ["Green & Yellow"],
                 "alt. batch" : null
+            },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            {
+              "name" : "Lychee Martini BB",
+              "glass" : ["Coupe"],
+              "rim" : null,
+              "wine" : null,
+              "liquor" : ["Vodka - 2 oz"],
+              "liqueur" : ["Lychee Liqueur - 1 oz"],
+              "vermouth" : null,
+              "mixers" : ["Coconut Puree - .5 oz", "Lemon Juice - .25 oz"],
+              "garnish" : ["Lychee & Orchid"],
+              "section" : "originals",
+              "photo" : null,
+              "instructions" : ["Add all ingredients into a shaker with ice and shake until well-chilled", "Double Strain Into a Chilled Coupe Glass", "Garnish with Lychee & Orchid"],
+              "batch" : null,
+              "alt. batch" : null
             },
 
 
@@ -1769,7 +1812,7 @@
                 { "name": "Tito's Vodka", "description": [], "alternatives": [] },
                 { "name": "Key Lime Rum", "description": [], "alternatives": [] },
                 { "name": "Pho King Good Batch", "description": [], "alternatives": [] },
-                { "name": "", "description": [], "alternatives": [] },
+                { "name": "Coconut Puree", "description": [], "alternatives": [] },
                 { "name": "", "description": [], "alternatives": [] },
                 { "name": "", "description": [], "alternatives": [] },
                 { "name": "", "description": [], "alternatives": [] }
